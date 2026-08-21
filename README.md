@@ -103,17 +103,25 @@ An API key is required to run the application.
 
 ## 📱 Screenshots
 
-### 🎬 Popular Movies
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <b>🎬 Popüler Filmler</b><br><br>
+        <img src="https://github.com/user-attachments/assets/204cd32f-4e90-43ff-8255-2946e1d2a98b" width="100%" alt="Popüler Filmler">
+      </td>
+      <td align="center" width="33%">
+        <b>🔍 Film Arama</b><br><br>
+        <img src="https://github.com/user-attachments/assets/030b2c5a-549a-4f5c-b407-0db535e38da3" width="100%" alt="Film Arama">
+      </td>
+      <td align="center" width="33%">
+        <b>🎞️ Film Detayı</b><br><br>
+        <img src="https://github.com/user-attachments/assets/957abdcd-bfb0-435f-b2c3-4ab44d7c9105" width="100%" alt="Film Detayı">
+      </td>
+    </tr>
+  </table>
+</div>
 
-<img src="https://github.com/user-attachments/assets/204cd32f-4e90-43ff-8255-2946e1d2a98b" width="300">
-
-### 🔍 Movie Search
-
-<img src="https://github.com/user-attachments/assets/030b2c5a-549a-4f5c-b407-0db535e38da3" width="300">
-
-### 🎞️ Movie Details
-
-<img src="https://github.com/user-attachments/assets/957abdcd-bfb0-435f-b2c3-4ab44d7c9105" width="300">
 
 ---
 
