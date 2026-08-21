@@ -109,15 +109,15 @@ An API key is required to run the application.
   <table>
     <tr>
       <td align="center" width="33%">
-        <b>🎬 Popüler Filmler</b><br><br>
+        <b>🎬 Popular Films</b><br><br>
         <img src="https://github.com/user-attachments/assets/20a99ef2-6d8e-4092-9639-13736d9c01eb" width="100%" alt="Popüler Filmler" />
       </td>
       <td align="center" width="33%">
-        <b>🔍 Film Arama</b><br><br>
+        <b>🔍 Film Searching</b><br><br>
         <img src="https://github.com/user-attachments/assets/2952b88a-2e68-4e2a-82c9-10152ef38b2d" width="100%" alt="Film Arama" />
       </td>
       <td align="center" width="33%">
-        <b>🎞️ Film Detayı</b><br><br>
+        <b>🎞️ Film Details</b><br><br>
         <img src="https://github.com/user-attachments/assets/9eefeb54-2269-475e-b8f6-70230c1b0284" width="100%" alt="Film Detayı" />
       </td>
     </tr>
